@@ -1,6 +1,6 @@
 {
-  "name": "Fried Food POS",
-  "short_name": "Food POS",
+  "name": "CHIX & CRUNCH POS",
+  "short_name": "CHIX POS",
   "description": "Point of sale, inventory and shift management for a fried food business",
   "start_url": "./",
   "scope": "./",
