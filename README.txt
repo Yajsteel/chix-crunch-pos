@@ -31,3 +31,12 @@ TEST BEFORE REAL SALES
 - Make a small test sale and verify stock decreases and the sale appears in the owner's Sales tab.
 - End a test shift and verify the report.
 - Only use for live transactions after these checks pass.
+
+
+VOID COMPLETED SALE FEATURE
+1. Run void-completed-sale.sql once in Supabase SQL Editor.
+2. Upload and replace the extracted app files in the existing GitHub repository main folder.
+3. Commit changes and wait for deployment.
+4. Sign in as Owner, open Sales, choose a date, then use Void beside an active receipt.
+5. Enter a reason and confirm. Voided receipts remain in history, are excluded from sales/profit totals, and product stock is restored.
+Cashier accounts cannot execute the void operation; the database independently checks the owner role.
