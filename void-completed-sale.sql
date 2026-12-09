@@ -1,4 +1,4 @@
--- CHIX & CRUNCH POS: owner-only void completed sale
+-- CHIX & CRUNCH POS: admin/owner void completed sale
 -- Run once in Supabase SQL Editor. Existing sales are preserved.
 
 alter table public.pos_sales
@@ -25,8 +25,8 @@ declare
   v_qty integer;
 begin
   if v_uid is null then raise exception 'Please sign in first'; end if;
-  if not exists (select 1 from public.profiles where id = v_uid and role = 'owner') then
-    raise exception 'Only the owner can void completed sales';
+  if not exists (select 1 from public.profiles where id = v_uid and role in ('owner','admin')) then
+    raise exception 'Only an admin or owner can void completed sales';
   end if;
   if coalesce(length(trim(p_reason)), 0) = 0 then
     raise exception 'A reason is required to void a sale';
