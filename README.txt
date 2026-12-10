@@ -3,7 +3,7 @@ CHIX & CRUNCH POS — CLOUD VERSION
 WHAT THIS VERSION DOES
 - Supabase email/password login for owner and cashiers.
 - New self-service accounts are created as cashiers (never owner).
-- Owner-only inventory editing, product photos, and all-sales reporting.
+- Owner-only inventory editing and product photos. Owner and Admin can view all sales and filter by cashier email.
 - Cashiers can make sales and manage their own shifts.
 - Sales and inventory are stored in Supabase and shared across signed-in devices.
 - Checkout runs through a database function that checks stock and deducts it atomically.
