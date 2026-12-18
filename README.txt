@@ -40,3 +40,10 @@ VOID COMPLETED SALE FEATURE
 4. Sign in as Owner, open Sales, choose a date, then use Void beside an active receipt.
 5. Enter a reason and confirm. Voided receipts remain in history, are excluded from sales/profit totals, and product stock is restored.
 Cashier accounts cannot execute the void operation; the database independently checks the owner role.
+
+MONTHLY SALES REPORT UPDATE
+- Sales tab now has Daily sales and Monthly sales report modes.
+- Monthly sales report lets Owner/Admin choose a year and see January–December net sales, completed transaction count, voided transaction count, and estimated profit for each month, plus year totals.
+- Cashier email filter applies to both daily and monthly reports.
+- Monthly report data is read from the existing pos_sales table. No new SQL or database changes are required.
+- To publish this update, upload and replace ALL files from this ZIP in the ROOT of the existing GitHub Pages repository, then commit the changes.
